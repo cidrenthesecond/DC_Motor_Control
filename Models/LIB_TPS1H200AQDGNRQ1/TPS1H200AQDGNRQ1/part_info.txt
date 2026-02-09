@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=TPS1H200AQDGNRQ1
+PartCategory=Switch
+PackageCategory=Small Outline Packages
+PinCount=9
+Version=1.1
+Released=2019-01-31 00:20:57
+Downloaded=2026-01-31 12:01:42
+3D=Y

@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "DG35CB02P13200AH"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "DG35CB02P13200AH")
+        (spec "default")
+    )
+)

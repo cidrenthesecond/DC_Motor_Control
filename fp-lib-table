@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Project_Specific")(type "KiCad")(uri "${KIPRJMOD}/Project_Specific.pretty")(options "")(descr ""))
+  (lib (name "DC_Motor_Driver_LIB")(type "KiCad")(uri "${KIPRJMOD}/Models/LIB_DG35C-B-02P-13-200AH/DG35C-B-02P-13-200AH/KiCad/DC_Motor_Driver_LIB.pretty")(options "")(descr ""))
+)

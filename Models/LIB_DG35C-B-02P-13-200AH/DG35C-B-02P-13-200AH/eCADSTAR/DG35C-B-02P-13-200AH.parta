@@ -1,0 +1,66 @@
+(Japanese_coding: sjis)
+(function "ECS_20605755"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-06-09-11:46:26)
+    (utime 2025-06-09-11:46:26)
+    (interface
+        (port "1" (symbPinId 1) (portType INOUT))
+        (port "2" (symbPinId 2) (portType INOUT))
+    )
+    (property "symbolName" "DG35C-B-02P-13-200AH")
+)
+
+
+(pinAssign "ECS_20605755"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-06-09-11:46:26)
+    (utime 2025-06-09-11:46:26)
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (internal
+        (funcInst (functionRef "ECS_20605755")
+                (port "1" (match "1"))
+                (port "2" (match "2"))
+        )
+    )
+    (property "usePowerBox" "No")
+    (property "symbolName" "DG35C-B-02P-13-200AH")
+)
+
+
+(part "DG35C-B-02P-13-200AH"
+    (uver 1)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (ctime 2025-06-09-11:46:26)
+    (utime 2025-06-09-11:46:26)
+    (packageRef "DG35C-B-02P-13-200AH")
+    (pinAssignRef "ECS_20605755")
+    (interface
+        (port "1" (symbPinId 1) (portName "1") (portType INOUT))
+        (port "2" (symbPinId 2) (portName "2") (portType INOUT))
+    )
+    (partClass UNDEF)
+    (useInSchema Y)
+    (useInLayout Y)
+    (inPartsList Y)
+    (partType NORMAL)
+    (placeRestriction FREE)
+    (property "enetNonSeries" "YES")
+    (property "refDesPrefix" "J")
+    (property "description" "PCB terminal block; straight; 8.25mm; ways: 2; on PCBs; 4mm2; 20A")
+    (property "TME_Electronic_Components_Part_Number" "")
+    (property "TME_Electronic_Components_Price/Stock" "")
+    (property "Manufacturer_Name" "Degson")
+    (property "Manufacturer_Part_Number" "DG35C-B-02P-13-200AH")
+    (property "Datasheet_Link" "https://www.tme.eu/Document/f7b3ae482b0e9a7fb7314b3444ce19b3/DG35C-B-XXP-1Y-200A(H)%20T0-1.pdf")
+    (property "compAreaTopHeight" 15.4)
+)
+
+

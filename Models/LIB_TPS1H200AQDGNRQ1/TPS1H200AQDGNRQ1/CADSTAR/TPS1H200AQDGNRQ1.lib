@@ -1,0 +1,16 @@
+.TPS1H200AQDGNRQ1 :1 ;40V, 200 mOhm, Single-Channel Smart High-Side Switch
+SOP65P490X110-9N
+*STM S
+*NGS
+*PLB 1="IN" 2="DIAG_EN" 3="'FAULT'" 4="CL" 5="DELAY" 6="GND" 7="OUT" 8="VS" 9="EP"
+*MXP 9
+*DFN TPS1H200AQDGNRQ1
+~!TME Electronic Components Part Number (-)
+~!TME Electronic Components Price/Stock (-)
+~!Manufacturer_Name (Texas Instruments)
+~!Manufacturer_Part_Number (TPS1H200AQDGNRQ1)
+~!Link Datasheet (http://www.ti.com/lit/gpn/tps1h200a-q1)
+~!Height (1.1mm)
+~!3D_Model (TPS1H200AQDGNRQ1)
+TPS1H200AQDGNRQ1
+1.1!U 2.1!U 3.1!U 4.1!U 9.1!U 8.1!U 7.1!U 6.1!U 5.1!U 

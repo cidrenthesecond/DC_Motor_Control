@@ -1,0 +1,16 @@
+.DG35C-B-02P-13-200AH :1 ;PCB terminal block; straight; 8.25mm; ways: 2; on PCBs; 4mm2; 20A
+DG35CB02P13200AH
+*STM J
+*NGS
+*PLB 1="1" 2="2"
+*MXP 2
+*DFN DG35C-B-02P-13-200AH
+~!TME Electronic Components Part Number (-)
+~!TME Electronic Components Price/Stock (-)
+~!Manufacturer_Name (Degson)
+~!Manufacturer_Part_Number (DG35C-B-02P-13-200AH)
+~!Link Datasheet (https://www.tme.eu/Document/f7b3ae482b0e9a7fb7314b3444ce19b3/DG35C-B-XXP-1Y-200A(H)%20T0-1.pdf)
+~!Height (15.4mm)
+~!3D_Model (DG35C-B-02P-13-200AH)
+DG35C-B-02P-13-200AH
+1.1!U 2.1!U 

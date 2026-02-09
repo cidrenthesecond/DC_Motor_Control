@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'DG35C_B_02P_13_200AH'
+CLASS = IO
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "TME_ELECTRONIC_COMPONENTS_PART_NUMBER", "TME_ELECTRONIC_COMPONENTS_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Degson", "DG35C-B-02P-13-200AH" (!) = "", "DG35CB02P13200AH", "Other", "", "", "PCB terminal block; straight; 8.25mm; ways: 2; on PCBs; 4mm2; 20A", "https://www.tme.eu/Document/f7b3ae482b0e9a7fb7314b3444ce19b3/DG35C-B-XXP-1Y-200A(H)%20T0-1.pdf", "15.4 mm"
+END_PART
+
+END.

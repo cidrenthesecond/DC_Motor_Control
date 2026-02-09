@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'TPS1H200AQDGNRQ1'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "TME_ELECTRONIC_COMPONENTS_PART_NUMBER", "TME_ELECTRONIC_COMPONENTS_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Texas Instruments", "TPS1H200AQDGNRQ1" (!) = "", "SOP65P490X110-9N", "Small Outline Packages", "", "", "40V, 200 mOhm, Single-Channel Smart High-Side Switch", "http://www.ti.com/lit/gpn/tps1h200a-q1", "1.1 mm"
+END_PART
+
+END.

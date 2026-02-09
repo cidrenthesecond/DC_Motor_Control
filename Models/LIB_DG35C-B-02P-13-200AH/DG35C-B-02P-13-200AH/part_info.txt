@@ -1,0 +1,9 @@
+Manufacturer=Degson
+PartNumber=DG35C-B-02P-13-200AH
+PartCategory=Connector
+PackageCategory=Other
+PinCount=2
+Version=1.1
+Released=2025-06-09 11:46:26
+Downloaded=2026-01-31 17:20:25
+3D=Y

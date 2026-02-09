@@ -1,0 +1,114 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "DG35C-B-02P-13-200AH"
+   (description "PCB terminal block; straight; 8.25mm; ways: 2; on PCBs; 4mm2; 20A")
+   (family "CON")
+   (package "DG35CB02P13200AH")
+   (attribute "Datasheet Link" "https://www.tme.eu/Document/f7b3ae482b0e9a7fb7314b3444ce19b3/DG35C-B-XXP-1Y-200A(H)%20T0-1.pdf")
+   (attribute "Geometry.Height" "15.4mm")
+   (attribute "TME Electronic Components Part Number" "")
+   (attribute "TME Electronic Components Price/Stock" "")
+   (attribute "Manufacturer_Name" "Degson")
+   (attribute "Manufacturer_Part_Number" "DG35C-B-02P-13-200AH")
+   (gate
+    (symbol "DG35C-B-02P-13-200AH")
+    (pin "1" 1 PS)
+    (pin "2" 2 PS)
+   )
+  )
+  (symbol "DG35C-B-02P-13-200AH"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 600 100) (pt 600 -200) (pt 200 -200) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "DG35CB02P13200AH"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.075 -6.8)
+      (pt 13.325 -6.8)
+      (pt 13.325 6.8)
+      (pt -5.075 6.8)
+      (pt -5.075 -6.8))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -5.075 6.8)
+      (pt 13.325 6.8)
+      (pt 13.325 -6.8)
+      (pt -5.075 -6.8)
+      (pt -5.075 6.8))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -6.075 7.8)
+      (pt 14.325 7.8)
+      (pt 14.325 -7.8)
+      (pt -6.075 -7.8)
+      (pt -6.075 7.8))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -5.7 0)
+      (arc (pt -5.700 0.000) (pt -5.700 -0.050) (pt -5.600 0.050) (start 180.0) (sweep 180.0))
+      (pt -5.6 0)
+      (arc (pt -5.600 0.000) (pt -5.700 -0.050) (pt -5.600 0.050) (start 180.0) (sweep .0))
+      (pt -5.7 0))))
+   (leg 1 (pt 0.000 0.000) (padstack 0))
+   (leg 2 (pt 8.250 0.000) (padstack 2))
+   (padstack 0
+    (hole 1.6)
+    (plated true)
+    (pad (layer TCOP) (square 2.400))
+    (pad (layer INNER) (round 2.400))
+    (pad (layer BCOP) (square 2.400))
+   )
+   (padstack 2
+    (hole 1.6)
+    (plated true)
+    (pad (layer TCOP) (round 2.400))
+    (pad (layer INNER) (round 2.400))
+    (pad (layer BCOP) (round 2.400))
+   )
+   (model "DG35C-B-02P-13-200AH.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

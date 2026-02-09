@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "DG35C-B-02P-13-200AH"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2025-06-09-11:46:26)
+    (mountForm default
+        (footprintRef "DG35CB02P13200AH")
+        (spec "System")
+    )
+)

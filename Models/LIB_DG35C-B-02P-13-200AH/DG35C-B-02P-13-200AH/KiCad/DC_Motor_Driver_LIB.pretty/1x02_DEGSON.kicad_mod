@@ -1,0 +1,117 @@
+(footprint "1x02_DEGSON"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DG35C-B-02P-13-200AH-1")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 4.125 0 0)
+		(layer "F.SilkS")
+		(uuid "917a4de4-5283-486d-95d6-60a0b4971bdd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "1x02_DEGSON"
+		(at 4.125 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "9af204ec-d338-4154-af41-8e44c1ce27ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "36060c2c-2e79-471b-bf90-92c30cb3c968")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bfd935db-0a4b-4ba9-bfc0-0e506a6c9003")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -7 -7.75)
+		(end 17 7.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "35d531ee-b529-4868-88b2-2341321402db")
+	)
+	(fp_rect
+		(start -7 -7.75)
+		(end 17 7.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b161cc03-59c7-4d5e-80b1-dc31462b5e71")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.125 0 0)
+		(layer "F.Fab")
+		(uuid "7273582b-7a29-4355-b852-addfc30d3725")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "79483179-ff43-49f4-bdd9-5f52087eb120")
+	)
+	(pad "2" thru_hole circle
+		(at 10 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "06fa33f8-0005-413e-8abd-57901452a41c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Models/LIB_DG35C-B-02P-13-200AH/DG35C-B-02P-13-200AH/3D/DG58C-B-02P-13-00A_H_.stp"
+		(offset
+			(xyz 25.1 7.8 -3.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -180 -90)
+		)
+	)
+)
