@@ -4765,7 +4765,7 @@
 		)
 		(uuid "fff1debd-a2e8-45cc-81c9-26b2a94f61bc")
 	)
-	(global_label "-Sense"
+	(global_label "Sense-"
 		(shape output)
 		(at 137.16 91.44 180)
 		(fields_autoplaced yes)
@@ -4853,7 +4853,7 @@
 			)
 		)
 	)
-	(global_label "+Sense"
+	(global_label "Sense+"
 		(shape output)
 		(at 137.16 81.28 180)
 		(fields_autoplaced yes)

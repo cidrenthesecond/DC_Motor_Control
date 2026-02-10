@@ -6361,6 +6361,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 157.48 46.99 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73a07d7a-d56f-4aff-9e22-f8bd04051a31")
+		(property "Reference" "#PWR083"
+			(at 157.48 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 157.48 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 157.48 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0f494050-9c20-4136-a426-a3799d8b8511")
+		)
+		(instances
+			(project "DC_Motor_Driver"
+				(path "/99ac0da8-01e5-4e9c-b7e5-1992c856daff/68c779e3-5fa7-491a-b3ba-672fce94f0e8"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 62.23 46.99 0)
 		(unit 1)
@@ -6770,72 +6836,6 @@
 			(project "DC_Motor_Driver"
 				(path "/99ac0da8-01e5-4e9c-b7e5-1992c856daff/68c779e3-5fa7-491a-b3ba-672fce94f0e8"
 					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 157.48 46.99 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a673e648-4140-4bc8-ab92-9d2533c8c4de")
-		(property "Reference" "#PWR054"
-			(at 157.48 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "12V_External"
-			(at 157.48 41.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 157.48 46.99 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e71dfc8a-db64-4ccc-be66-901ca66bf344")
-		)
-		(instances
-			(project "DC_Motor_Driver"
-				(path "/99ac0da8-01e5-4e9c-b7e5-1992c856daff/68c779e3-5fa7-491a-b3ba-672fce94f0e8"
-					(reference "#PWR054")
 					(unit 1)
 				)
 			)
